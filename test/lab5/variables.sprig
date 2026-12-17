@@ -1,0 +1,33 @@
+// Declaration, access, assignment.
+let breakfast = "bagels";
+print breakfast;
+breakfast = "beignets";
+print breakfast;
+
+// Missing initializer -> nil.
+let empty;
+print empty;
+
+// Redeclaration is allowed.
+let x = 1;
+let x = 2;
+print x;
+
+// Assignment is an expression and is right-associative.
+let p;
+let q;
+p = q = 7;
+print p;
+print q;
+print p = 8;
+
+// Inner blocks can write to outer variables.
+let day = "Monday";
+{
+  day = "Tuesday";
+}
+print day;
+
+// Using a variable before it is declared is a runtime error.
+print later;
+let later = "too late";

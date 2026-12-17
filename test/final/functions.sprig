@@ -1,0 +1,55 @@
+// Function declaration, call, return, recursion, closures, first-class functions.
+fn sayHi(first, last) {
+  print "Hi, " + first + " " + last + "!";
+}
+sayHi("CIS 343", "Students");
+
+// No return statement -> nil
+print sayHi("a", "b");
+
+// Early return from inside a loop
+fn count(n) {
+  while (n < 100) {
+    if (n == 3) return n;
+    print n;
+    n = n + 1;
+  }
+}
+print count(1);
+
+// Recursion
+fn fib(n) {
+  if (n <= 1) return n;
+  return fib(n - 2) + fib(n - 1);
+}
+for (let i = 0; i < 10; i = i + 1) print fib(i);
+
+// Closure
+fn makeCounter() {
+  let i = 0;
+  fn count() {
+    i = i + 1;
+    print i;
+  }
+  return count;
+}
+let counter = makeCounter();
+counter();
+counter();
+
+// Functions are values
+fn addPair(a, b) { return a + b; }
+fn identity(a) { return a; }
+print identity(addPair)(1, 2);
+print addPair;
+print clock;
+
+// Mutual recursion works because names are checked at runtime
+fn isOdd(n) { if (n == 0) return false; return isEven(n - 1); }
+fn isEven(n) { if (n == 0) return true; return isOdd(n - 1); }
+print isEven(10);
+
+// Native functions
+print type(1) + " " + type("s") + " " + type(true) + " " + type(nil) + " " + type(fib);
+print str(42) + "!";
+print clock() > 0;

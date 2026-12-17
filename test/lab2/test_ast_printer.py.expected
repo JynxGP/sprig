@@ -1,0 +1,4 @@
+PASS  (* (- 123) (group 45.67))
+PASS  (== (! true) (!= "hi" nil))
+PASS  (>= (- (+ 1 (* 2 3)) (/ (% 4 5) 6)) false)
+PASS  (<= (group (group (< 1 2))) (group (> 3 4)))

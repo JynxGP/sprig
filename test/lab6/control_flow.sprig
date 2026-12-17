@@ -1,0 +1,45 @@
+// if / else
+let n = 7;
+if (n > 5) print "big"; else print "small";
+if (n < 5) print "small";
+else {
+  print "not small";
+}
+
+// while
+let i = 0;
+while (i < 3) {
+  print i;
+  i = i + 1;
+}
+
+// for (desugared to while)
+for (let j = 0; j < 3; j = j + 1) print j * 10;
+
+// for with an existing variable and empty clauses
+let k = 0;
+for (k = 5; k < 7;) {
+  print k;
+  k = k + 1;
+}
+
+// Fibonacci check point from lecture
+let a = 0;
+let temp;
+for (let b = 1; a < 100; b = temp + b) {
+  print a;
+  temp = a;
+  a = b;
+}
+
+// Dangling else: the else belongs to the nearest if.
+if (true) if (false) print "inner then"; else print "inner else";
+if (false) if (true) print "A"; else print "B";
+print "after dangling else";
+
+// and / or return the operand that decided the result (short-circuit).
+print "hi" or 2;
+print nil or "yes";
+print 1 and 2;
+print false and undefinedVariable;  // right side never evaluated
+print n > 5 and n < 10 or n == 0;

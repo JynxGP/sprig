@@ -1,0 +1,4 @@
+print "before";
+print 1 $ 2;
+print "unterminated;
+print "still works";

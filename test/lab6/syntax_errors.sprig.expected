@@ -1,0 +1,10 @@
+[line 2] Error at 'let': A declaration can't be the body of 'if'; wrap it in braces.
+[line 3] Error at 'monday': Expect '(' after 'if'.
+[line 4] Error at 'print': Expect ')' after if condition.
+[line 5] Error at 'print': Expect ')' after condition.
+[line 6] Error at 'true': Expect '(' after 'while'.
+[line 7] Error at 'let': Expect '(' after 'for'.
+[line 7] Error at ')': Expect ';' after expression.
+[line 8] Error at 'print': Expect ')' after for clauses.
+[line 9] Error at 'i': Expect ';' after variable declaration.
+[line 9] Error at ')': Expect ';' after expression.

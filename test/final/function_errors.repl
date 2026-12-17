@@ -1,0 +1,9 @@
+fn two(a, b) { return a + b; }
+two(1);
+two(1, 2, 3);
+"totally not a function"();
+let a = 42;
+a();
+clock(42);
+error("custom message");
+two(1, 2);

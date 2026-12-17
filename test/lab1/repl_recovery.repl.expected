@@ -1,0 +1,7 @@
+Sprig REPL. Press Ctrl-C to exit.
+> before
+> [line 1] Error: Unexpected character '$'.
+> [line 1] Error: Unterminated string.
+> still works
+> 
+Bye!

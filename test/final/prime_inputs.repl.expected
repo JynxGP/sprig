@@ -1,0 +1,24 @@
+2 is a prime number
+1021 is a prime number
+1023 is not a prime number
+9 is not a prime number
+Sprig REPL. Press Ctrl-C to exit.
+> > true
+> true
+> false
+> false
+> [line 12] Runtime error: isPrime expects a whole number, got 3.14.
+> [line 13] Runtime error: isPrime expects a positive number, got 0.
+> [line 13] Runtime error: isPrime expects a positive number, got -3.
+> [line 11] Runtime error: isPrime expects a number, got string.
+> false
+> true
+> false
+> false
+> true
+> true
+> true
+> [line 11] Runtime error: isPrime expects a number, got bool.
+> [line 11] Runtime error: isPrime expects a number, got nil.
+> 
+Bye!

@@ -1,0 +1,10 @@
+let monday = true;
+if (monday) let beverage = "espresso";
+if monday) print "no paren";
+if (monday print "no paren";
+while (true print "x";
+while true) print "x";
+for let i = 0; i < 3; i = i + 1) print i;
+for (let i = 0; i < 3; i = i + 1 print i;
+for (let i = 0 i < 3; i = i + 1) print i;
+print "parser recovered";

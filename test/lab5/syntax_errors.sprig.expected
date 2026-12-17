@@ -1,0 +1,4 @@
+[line 3] Error at '=': Invalid assignment target.
+[line 4] Error at '=': Invalid assignment target.
+[line 5] Error at '=': Expect variable name after 'let'.
+[line 7] Error at end: Expect '}' after block.

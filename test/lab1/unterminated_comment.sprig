@@ -1,0 +1,4 @@
+// args: --tokens
+print 1;
+/* outer /* inner */
+   the outer comment is never closed

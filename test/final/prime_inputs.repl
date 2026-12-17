@@ -1,0 +1,18 @@
+// args: -i examples/prime.sprig
+isPrime(2);
+isPrime(1021);
+isPrime(1023);
+isPrime(9);
+isPrime(3.14);
+isPrime(0);
+isPrime(-3);
+isPrime("42");
+isPrime(1);
+isPrime(3);
+isPrime(4);
+isPrime(25);
+isPrime(97);
+isPrime(7919);
+isPrime(1000003);
+isPrime(true);
+isPrime(nil);

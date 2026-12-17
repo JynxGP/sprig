@@ -1,0 +1,4 @@
+print "a";
+return 1;
+fn f() { return; }
+print f();

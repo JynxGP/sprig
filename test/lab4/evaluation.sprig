@@ -1,0 +1,15 @@
+// Expression evaluation (midterm), including Boolean <-> Number coercion.
+print 1 + 2 * 3;
+print 10 / 4;
+print 7 % 3;
+print "con" + "cat";
+print true + 1;          // true is 1 in arithmetic
+print false * 5;         // false is 0
+print -true;
+print !0;                // 0 is falsy
+print !"";               // empty string is truthy
+print 1 == true;         // == never coerces
+print 123 == "123";
+print nil == nil;
+print 3 < 5;
+print 1 / 0;

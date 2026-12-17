@@ -1,0 +1,5 @@
+// args: --tokens
+let a = 1 @ 2;
+let b = #;
+let c = 7.;
+let s = "never closed;

@@ -1,0 +1,14 @@
+7
+2.5
+1
+concat
+2
+0
+-1
+true
+false
+false
+false
+true
+true
+[line 15] Runtime error: Division by zero.

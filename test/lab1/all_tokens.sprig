@@ -1,0 +1,11 @@
+// args: --tokens
+// Every token type in Sprig.
+( ) { } , - + ; / * %
+! != = == < <= > >=
+myVar _under score2 order
+"hello" "" "123"
+42 3.14 0.5
+and else false fn for if let nil or print return true while
+/* block comment
+   /* nested block comment */
+   still a comment */

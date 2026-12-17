@@ -1,0 +1,10 @@
+Sprig REPL. Press Ctrl-C to exit.
+> > [line 1] Runtime error: Expected 2 arguments but got 1.
+> [line 1] Runtime error: Expected 2 arguments but got 3.
+> [line 1] Runtime error: Can only call functions, got string.
+> > [line 1] Runtime error: Can only call functions, got number.
+> [line 1] Runtime error: Expected 0 arguments but got 1.
+> [line 1] Runtime error: custom message
+> 3
+> 
+Bye!
