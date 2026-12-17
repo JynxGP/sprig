@@ -26,12 +26,12 @@ python test/run_tests.py                   # run every test (24 tests)
 
 * **Prime demo:** `python src/sprig.py -i examples/prime.sprig`, then type
   `isPrime(3.14);`, `isPrime(0);`, `isPrime(-3);`, `isPrime("42");` or any number.
-* **Key topic, Function Call:** `examples/add.sprig`
+* **Key topic, While Statement:** `examples/count.sprig`
 
 ```bash
-python src/sprig.py --tokens examples/add.sprig   # scanning
-python src/sprig.py --ast examples/add.sprig      # parsing
-python src/sprig.py examples/add.sprig            # interpreting -> 5
+python src/sprig.py --tokens examples/count.sprig   # scanning
+python src/sprig.py --ast examples/count.sprig      # parsing
+python src/sprig.py examples/count.sprig            # interpreting -> 1 2 3 done
 ```
 
 ## Lexical grammar
