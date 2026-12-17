@@ -1,11 +1,3 @@
-// --- start AI code ---
-// prime.sprig - checks whether a number is prime.
-//
-// Run:            python src/sprig.py examples/prime.sprig
-// Test live:      python src/sprig.py -i examples/prime.sprig
-//                 > isPrime(97);
-
-// FUNCTION DECLARATION: 'fn' name ( parameters ) { body }
 fn isPrime(n) {
   // Only positive whole numbers can be checked; anything else is an error.
   if (type(n) != "number") error("isPrime expects a number, got " + type(n) + ".");
@@ -31,4 +23,3 @@ check(2);
 check(1021);
 check(1023);
 check(9);
-// --- end AI code ---

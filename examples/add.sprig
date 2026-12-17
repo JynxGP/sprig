@@ -1,7 +1,4 @@
-// --- start AI code ---
-// add.sprig - key topic example: FUNCTION CALL
 fn add(a, b) {
   return a + b;
 }
 print add(2, 3);
-// --- end AI code ---
