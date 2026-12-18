@@ -1,4 +1,3 @@
-# --- start AI code ---
 """Sprig entry point.
 
 Usage:

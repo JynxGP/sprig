@@ -1,4 +1,3 @@
-# --- start AI code ---
 """AST printer (Lab 2): prints a tree in Lisp form, e.g. (* (- 123) (group 45.67)).
 
 Every node becomes "(name child child ...)", so the printed string maps to
@@ -12,7 +11,7 @@ def format_number(value):
         return str(int(value))
     return repr(value)
 
-
+# --- start AI code ---
 class AstPrinter:
     def print(self, node):
         method = getattr(self, "visit_" + type(node).__name__)
@@ -41,7 +40,7 @@ class AstPrinter:
 
     def visit_Unary(self, node):
         return self.parenthesize(node.operator.lexeme, node.right)
-
+# --- end AI code ---
     def visit_Binary(self, node):
         return self.parenthesize(node.operator.lexeme, node.left, node.right)
 
@@ -88,4 +87,3 @@ class AstPrinter:
         if node.value is None:
             return "(return)"
         return self.parenthesize("return", node.value)
-# --- end AI code ---

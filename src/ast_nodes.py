@@ -1,4 +1,3 @@
-# --- start AI code ---
 """AST node classes (Lab 2 expressions, Labs 4-6 statements, final: functions).
 
 Each node only stores what is needed to print or execute it.
@@ -64,7 +63,7 @@ class Call(Expr):
 class Stmt:
     pass
 
-
+# --- start AI code ---
 class Expression(Stmt):
     def __init__(self, expression):
         self.expression = expression

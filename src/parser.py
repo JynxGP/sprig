@@ -1,4 +1,3 @@
-# --- start AI code ---
 """Recursive descent parser (Labs 3-6 + functions): tokens -> AST.
 
 Each grammar rule is one method. Lowest precedence is at the top.
@@ -76,7 +75,7 @@ class Parser:
                 self.advance()        # always make progress (no infinite loop)
             self.synchronize()
             return None
-
+# --- start AI code ---
     def function_declaration(self):
         name = self.consume(T.IDENTIFIER, "Expect function name after 'fn'.")
         self.consume(T.LEFT_PAREN, "Expect '(' after function name.")
@@ -101,7 +100,7 @@ class Parser:
             initializer = self.expression()
         self.consume(T.SEMICOLON, "Expect ';' after variable declaration.")
         return ast.Let(name, initializer)
-
+# --- end AI code ---
     # ------------------------------- statements -------------------------------
     def statement(self):
         if self.match(T.PRINT):
@@ -210,7 +209,7 @@ class Parser:
             value = self.expression()
         self.consume(T.SEMICOLON, "Expect ';' after return value.")
         return ast.Return(keyword, value)
-
+# --- start AI code ---
     # ------------------------------ expressions -------------------------------
     def expression(self):
         return self.assignment()

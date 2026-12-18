@@ -1,4 +1,3 @@
-# --- start AI code ---
 """Shared error reporting for every stage of the Sprig interpreter.
 
 Every stage (scanner, parser, interpreter) reports through these functions,
@@ -48,4 +47,3 @@ def runtime_error(error):
     global had_runtime_error
     print(f"[line {error.token.line}] Runtime error: {error.message}", file=sys.stderr)
     had_runtime_error = True
-# --- end AI code ---

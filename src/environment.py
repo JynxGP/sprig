@@ -1,4 +1,3 @@
-# --- start AI code ---
 """Environment (Lab 5): where variables live.
 
 Each environment is a dictionary plus a link to its enclosing (parent)
@@ -27,7 +26,7 @@ class Environment:
         # Checked at runtime (dynamic reference check), so functions can refer
         # to functions declared later in the file.
         raise SprigRuntimeError(name_token, f"Undefined variable '{name_token.lexeme}'.")
-
+# --- start AI code ---
     def assign(self, name_token, value):
         env = self
         while env is not None:

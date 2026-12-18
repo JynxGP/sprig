@@ -1,4 +1,3 @@
-# --- start AI code ---
 """Tree-walk interpreter: executes statements and evaluates expressions.
 
 Values are represented with Python objects:
@@ -96,7 +95,7 @@ class SprigCallable:
     def call(self, interpreter, arguments):
         raise NotImplementedError
 
-
+# --- start AI code ---
 class SprigFunction(SprigCallable):
     def __init__(self, declaration, closure):
         self.declaration = declaration  # the Function AST node
@@ -257,7 +256,7 @@ class Interpreter:
         if expr.operator.type == T.MINUS:
             return -to_number(expr.operator, right)
         return not is_truthy(right)  # '!'
-
+# --- end AI code ---
     def visit_Binary(self, expr):
         # Operands are evaluated left to right.
         left = self.evaluate(expr.left)
@@ -301,7 +300,7 @@ class Interpreter:
         if t == T.LESS_EQUAL:
             return a <= b
         raise SprigRuntimeError(op, "Unknown operator.")
-
+# --- start AI code ---
     def number_operand(self, op, value):
         if is_number(value) or type(value) is bool:
             return to_number(op, value)

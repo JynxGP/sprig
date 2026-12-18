@@ -6,14 +6,12 @@ fn isPrime(n) {
 
   if (n == 1) return false;            // 1 is not prime
 
-  // Try every divisor d with d * d <= n (we only need to check up to sqrt(n)).
   for (let d = 2; d * d <= n; d = d + 1) {
     if (n % d == 0) return false;      // found a divisor -> not prime
   }
   return true;
 }
 
-// Prints a readable answer for one number.
 fn check(n) {
   if (isPrime(n)) print str(n) + " is a prime number";
   else print str(n) + " is not a prime number";
