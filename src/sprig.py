@@ -8,6 +8,7 @@ Usage:
     python src/sprig.py --tokens [file]       only scan: print the tokens        (Lab 1)
     python src/sprig.py --ast [file]          scan + parse: print the AST        (Labs 2-3)
 """
+import re
 import sys
 
 import errors
@@ -15,6 +16,9 @@ from ast_printer import AstPrinter
 from interpreter import Interpreter
 from parser import Parser
 from scanner import Scanner
+
+# A line that is only a number or a quoted string, e.g. 97, -3, 3.14, "42"
+SHORTCUT = re.compile(r'^\s*(-?\d+(\.\d+)?|"[^"]*")\s*$')
 
 USAGE = "Usage: python src/sprig.py [--tokens | --ast] [-i] [script.sprig]"
 
@@ -63,6 +67,11 @@ def run_prompt(interpreter, mode):
         except (KeyboardInterrupt, EOFError):
             print("\nBye!")
             return
+        # Shortcut for the prime demo: if a check() function is loaded, typing
+        # just a value runs check(value) on it.
+        match = SHORTCUT.match(line)
+        if match and "check" in interpreter.globals.values:
+            line = f"check({match.group(1)});"
         # Errors are reported, then the loop continues with the next line.
         run(line, interpreter, mode, echo=True)
 

@@ -7,10 +7,10 @@ Sprig REPL. Press Ctrl-C to exit.
 > true
 > false
 > false
-> [line 12] Runtime error: isPrime expects a whole number, got 3.14.
-> [line 13] Runtime error: isPrime expects a positive number, got 0.
-> [line 13] Runtime error: isPrime expects a positive number, got -3.
-> [line 11] Runtime error: isPrime expects a number, got string.
+> [line 4] Runtime error: isPrime expects a whole number, got 3.14.
+> [line 5] Runtime error: isPrime expects a positive number, got 0.
+> [line 5] Runtime error: isPrime expects a positive number, got -3.
+> [line 3] Runtime error: isPrime expects a number, got string.
 > false
 > true
 > false
@@ -18,7 +18,7 @@ Sprig REPL. Press Ctrl-C to exit.
 > true
 > true
 > true
-> [line 11] Runtime error: isPrime expects a number, got bool.
-> [line 11] Runtime error: isPrime expects a number, got nil.
+> [line 3] Runtime error: isPrime expects a number, got bool.
+> [line 3] Runtime error: isPrime expects a number, got nil.
 > 
 Bye!
